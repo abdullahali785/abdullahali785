@@ -5,8 +5,8 @@
 </p>
 
 ## About Me:
-I’m interested in Software Architecture, Agentic AI, and Machine Learning <br>
-I’m currently working on an Pull Request Reviewer Agent that specializes in detecting Software Design flaws <br>
+I’m interested in Software Architecture<br>
+I’m currently working on an Pull Request Reviewer Agent that specializes in detecting Software Architecture flaws <br>
 Outside of tech, I love working out<br>
 
 ## Connect With Me!
